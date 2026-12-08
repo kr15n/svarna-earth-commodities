@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Svarna Earth Commodities | West Lampung Coffee &amp; Spices Export</title>
+
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#F9F7F2',
+                        forest: '#1B3B2B',
+                        'forest-dark': '#12281D',
+                        coffee: '#4A3525',
+                        brass: '#C89B3C',
+                        'brass-light': '#DFB965',
+                        charcoal: '#1F2421',
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-cream text-charcoal font-sans antialiased selection:bg-forest selection:text-cream">
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-forest/10 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div
+                        class="w-10 h-10 rounded-xl bg-forest flex items-center justify-center text-brass shadow-sm group-hover:bg-forest-dark transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
+                                d="M12 3v18m0-18c-4 3-7 7-7 11a7 7 0 0014 0c0-4-3-8-7-11z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <span
+                            class="font-serif font-bold text-lg sm:text-xl tracking-wide text-forest block leading-none">SVARNA
+                            EARTH</span>
+                        <span
+                            class="text-[10px] tracking-[0.22em] uppercase text-coffee font-semibold">Commodities</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav
+                    class="hidden md:flex items-center space-x-8 text-xs font-semibold tracking-widest uppercase text-charcoal/80">
+                    <a href="#home" class="hover:text-forest transition-colors">HOME</a>
+                    <a href="#catalog" class="hover:text-forest transition-colors">CATALOG</a>
+                    <a href="#export" class="hover:text-forest transition-colors">EXPORT</a>
+                    <a href="#about" class="hover:text-forest transition-colors">ABOUT</a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center md:hidden">
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu"
+                        class="p-2.5 rounded-xl text-forest hover:bg-forest/5 transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-cream border-t border-forest/10 px-4 py-4 space-y-2 uppercase tracking-widest text-xs font-semibold">
+            <a href="#home" class="block px-4 py-2.5 rounded-xl hover:bg-forest/5">HOME</a>
+            <a href="#catalog" class="block px-4 py-2.5 rounded-xl hover:bg-forest/5">CATALOG</a>
+            <a href="#export" class="block px-4 py-2.5 rounded-xl hover:bg-forest/5">EXPORT</a>
+            <a href="#about" class="block px-4 py-2.5 rounded-xl hover:bg-forest/5">ABOUT</a>
+        </div>
+    </header>
+
+    <!-- HOME: Full-Bleed Editorial Hero Section -->
+    <section id="home" class="relative overflow-hidden bg-forest text-cream min-h-[82vh] flex items-center">
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=1800&q=80"
+                alt="West Lampung Coffee & Spice Highlands" onerror="this.style.display='none'"
+                class="w-full h-full object-cover opacity-35">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-r from-forest-dark via-forest/90 to-forest/60"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 sm:py-32 w-full">
+            <div class="max-w-3xl">
+                <span
+                    class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brass/20 border border-brass/30 text-brass-light text-xs font-semibold tracking-wider uppercase mb-6">
+                    <span class="w-1.5 h-1.5 rounded-full bg-brass"></span> Indonesian Agricultural Exporter
+                </span>
+                <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight tracking-tight mb-6">
+                    Premium Indonesian Commodities Direct from West Lampung
+                </h1>
+                <p class="text-lg sm:text-xl text-cream/85 font-light leading-relaxed mb-9 max-w-2xl">
+                    Sustainable sourcing and export-grade quality. We connect global roasters, spice processors, and
+                    importers directly with West Lampung's finest Robusta green coffee beans, Cassia Vera cinnamon, and
+                    whole dried cloves.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#catalog"
+                        class="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-brass text-forest-dark font-semibold text-sm hover:bg-brass-light transition-all shadow-md">
+                        Explore Catalog
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </a>
+                    <a href="#export"
+                        class="inline-flex items-center px-7 py-3.5 rounded-xl border border-cream/30 text-cream font-medium text-sm hover:bg-cream/10 transition-all">
+                        Export &amp; Inquiry
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATALOG: 3 West Lampung Commodities -->
+    <section id="catalog" class="py-20 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+            <div>
+                <span class="text-xs font-bold tracking-[0.2em] uppercase text-brass block mb-2">Catalog</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-forest">West Lampung Commodities</h2>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="inline-flex p-1.5 rounded-xl bg-forest/5 border border-forest/10 self-start">
+                <button onclick="filterProducts('all')" data-filter="all"
+                    class="filter-btn active px-5 py-2 rounded-lg text-sm font-medium transition-all bg-forest text-cream shadow-sm">
+                    All Commodities
+                </button>
+                <button onclick="filterProducts('coffee')" data-filter="coffee"
+                    class="filter-btn px-5 py-2 rounded-lg text-sm font-medium text-charcoal/70 hover:text-forest transition-all">
+                    Coffee
+                </button>
+                <button onclick="filterProducts('spices')" data-filter="spices"
+                    class="filter-btn px-5 py-2 rounded-lg text-sm font-medium text-charcoal/70 hover:text-forest transition-all">
+                    Spices
+                </button>
+            </div>
+        </div>
+
+        <!-- 3-Column Product Grid -->
+        <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Product cards are rendered dynamically via JS -->
+        </div>
+    </section>
+
+    <!-- EXPORT: Export Process & Inquiry -->
+    <section id="export" class="py-20 sm:py-24 bg-forest text-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs font-bold tracking-[0.2em] uppercase text-brass block mb-2">Export</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-semibold mb-4">Our 4-Step Export Process</h2>
+                <p class="text-cream/75 text-sm sm:text-base">Every shipment undergoes rigorous quality control from
+                    harvest to container stuffing to guarantee international compliance.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+                <!-- Step 1 -->
+                <div class="p-7 rounded-3xl bg-forest-dark/80 border border-cream/10">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-brass/20 text-brass flex items-center justify-center font-serif text-xl font-bold mb-5">
+                        01</div>
+                    <h3 class="font-serif text-xl font-semibold mb-2">Direct Harvesting</h3>
+                    <p class="text-sm text-cream/75 leading-relaxed">Selective picking of ripe coffee cherries, mature
+                        Cassia Vera bark, and hand-picked clove buds in West Lampung.</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="p-7 rounded-3xl bg-forest-dark/80 border border-cream/10">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-brass/20 text-brass flex items-center justify-center font-serif text-xl font-bold mb-5">
+                        02</div>
+                    <h3 class="font-serif text-xl font-semibold mb-2">Sun-Drying &amp; Processing</h3>
+                    <p class="text-sm text-cream/75 leading-relaxed">Controlled natural sun-drying on raised beds and
+                        clean hulling to preserve natural aromatics and prevent mold.</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="p-7 rounded-3xl bg-forest-dark/80 border border-cream/10">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-brass/20 text-brass flex items-center justify-center font-serif text-xl font-bold mb-5">
+                        03</div>
+                    <h3 class="font-serif text-xl font-semibold mb-2">Lab &amp; Moisture Grading</h3>
+                    <p class="text-sm text-cream/75 leading-relaxed">Strict moisture testing (12%–13% max), screen
+                        sizing, and defect sorting to meet EK-1, KA/KB, and AB6 standards.</p>
+                </div>
+                <!-- Step 4 -->
+                <div class="p-7 rounded-3xl bg-forest-dark/80 border border-cream/10">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-brass/20 text-brass flex items-center justify-center font-serif text-xl font-bold mb-5">
+                        04</div>
+                    <h3 class="font-serif text-xl font-semibold mb-2">Container Stuffing &amp; Global Shipping</h3>
+                    <p class="text-sm text-cream/75 leading-relaxed">Export-grade jute/GrainPro packaging, phytosanitary
+                        certification, and FOB/CIF container dispatch worldwide.</p>
+                </div>
+            </div>
+
+            <!-- Export Inquiry Form -->
+            <div id="contact" class="bg-cream text-charcoal rounded-3xl p-8 sm:p-10 shadow-sm max-w-4xl mx-auto">
+                <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-forest mb-2">Request a Quote or Sample
+                </h3>
+                <p class="text-sm text-charcoal/70 mb-8">Fill out the form below and our export specialists will respond
+                    within 24 hours.</p>
+
+                <form id="inquiry-form" class="space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="name"
+                                class="block text-xs font-semibold uppercase tracking-wider text-forest mb-2">Full
+                                Name</label>
+                            <input type="text" id="name" required placeholder="John Doe"
+                                class="w-full px-4 py-3 rounded-xl bg-white border border-forest/15 text-sm focus:outline-none focus:border-forest transition-colors">
+                        </div>
+                        <div>
+                            <label for="company"
+                                class="block text-xs font-semibold uppercase tracking-wider text-forest mb-2">Company
+                                Name</label>
+                            <input type="text" id="company" required placeholder="Global Roasters Ltd."
+                                class="w-full px-4 py-3 rounded-xl bg-white border border-forest/15 text-sm focus:outline-none focus:border-forest transition-colors">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="email"
+                                class="block text-xs font-semibold uppercase tracking-wider text-forest mb-2">Business
+                                Email</label>
+                            <input type="email" id="email" required placeholder="procurement@company.com"
+                                class="w-full px-4 py-3 rounded-xl bg-white border border-forest/15 text-sm focus:outline-none focus:border-forest transition-colors">
+                        </div>
+                        <div>
+                            <label for="commodity"
+                                class="block text-xs font-semibold uppercase tracking-wider text-forest mb-2">Product of
+                                Interest</label>
+                            <select id="commodity"
+                                class="w-full px-4 py-3 rounded-xl bg-white border border-forest/15 text-sm focus:outline-none focus:border-forest transition-colors">
+                                <option value="West Lampung Robusta Green Coffee Beans">West Lampung Robusta Green
+                                    Coffee Beans</option>
+                                <option value="Cassia Vera Cinnamon (West Lampung)">Cassia Vera Cinnamon (West Lampung)
+                                </option>
+                                <option value="Whole Dried Cloves (West Lampung)">Whole Dried Cloves (West Lampung)
+                                </option>
+                                <option value="Multiple Commodities">Multiple Commodities</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="message"
+                            class="block text-xs font-semibold uppercase tracking-wider text-forest mb-2">Volume &amp;
+                            Message (MT / FCL, Destination Port)</label>
+                        <textarea id="message" rows="4" required
+                            placeholder="Please share your target volume, destination port, and preferred grade..."
+                            class="w-full px-4 py-3 rounded-xl bg-white border border-forest/15 text-sm focus:outline-none focus:border-forest transition-colors"></textarea>
+                    </div>
+
+                    <button type="submit"
+                        class="w-full py-3.5 rounded-xl bg-forest text-cream font-semibold text-sm hover:bg-forest-dark transition-all shadow-sm">
+                        Submit Export Inquiry
+                    </button>
+
+                    <!-- Inline Submission Feedback Box -->
+                    <div id="form-feedback"
+                        class="hidden p-4 rounded-xl bg-forest/10 border border-forest/20 text-forest text-sm text-center font-medium">
+                        Thank you! Your export inquiry has been received. Our West Lampung trade desk will respond
+                        within 24 hours.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT: Rooted in West Lampung -->
+    <section id="about" class="py-20 sm:py-24 bg-forest/5 border-b border-forest/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <div>
+                    <span class="text-xs font-bold tracking-[0.2em] uppercase text-brass block mb-2">About Us &amp;
+                        Origin</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-forest mb-6">
+                        Rooted in West Lampung
+                    </h2>
+                    <p class="text-charcoal/80 leading-relaxed mb-5">
+                        Located along the fertile Bukit Barisan mountain range in Lampung Barat, Indonesia, Svarna Earth
+                        Commodities partners directly with smallholder farming communities. Our volcanic highland
+                        terroir, rich in minerals and tropical rainfall, yields dense Robusta
+                        coffee, aromatic Cassia Vera, and oil-rich cloves.
+                    </p>
+                    <p class="text-charcoal/80 leading-relaxed mb-8">
+                        By eliminating unnecessary intermediaries, we ensure fair farm-gate pricing for our growers
+                        while maintaining strict moisture, defect, and phytosanitary standards for international buyers.
+                    </p>
+
+                    <!-- Key Export Metrics -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div class="p-5 rounded-2xl bg-cream border border-forest/10 shadow-sm">
+                            <div class="text-brass font-serif text-2xl font-bold mb-1">100%</div>
+                            <div class="text-sm font-semibold text-forest">Traceable</div>
+                            <p class="text-xs text-charcoal/70 mt-1">Farm-to-port lot tracking.</p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-cream border border-forest/10 shadow-sm">
+                            <div class="text-brass font-serif text-2xl font-bold mb-1">Direct</div>
+                            <div class="text-sm font-semibold text-forest">Farmer Network</div>
+                            <p class="text-xs text-charcoal/70 mt-1">West Lampung smallholders.</p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-cream border border-forest/10 shadow-sm">
+                            <div class="text-brass font-serif text-2xl font-bold mb-1">Export</div>
+                            <div class="text-sm font-semibold text-forest">Ready</div>
+                            <p class="text-xs text-charcoal/70 mt-1">COA &amp; Phytosanitary.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="aspect-[4/3] rounded-3xl overflow-hidden shadow-lg border border-forest/10">
+                        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1000&q=80"
+                            alt="West Lampung Coffee & Spice Processing"
+                            onerror="this.src='https://placehold.co/800x600/1B3B2B/F9F7F2?text=Rooted+in+West+Lampung'"
+                            class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-forest-dark text-cream/80 py-14 border-t border-forest">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div
+                class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 pb-8 border-b border-cream/10">
+                <div>
+                    <span class="font-serif font-bold text-xl text-cream tracking-wide block">SVARNA EARTH
+                        COMMODITIES</span>
+                    <p class="text-xs text-cream/60 mt-1.5">West Lampung, Lampung, Indonesia • export@svarnaearth.com
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-6 text-xs font-semibold tracking-widest uppercase text-cream/75">
+                    <a href="#home" class="hover:text-brass transition-colors">HOME</a>
+                    <a href="#catalog" class="hover:text-brass transition-colors">CATALOG</a>
+                    <a href="#export" class="hover:text-brass transition-colors">EXPORT</a>
+                    <a href="#about" class="hover:text-brass transition-colors">ABOUT</a>
+                </div>
+            </div>
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-cream/55">
+                <div>&copy; 2026 Svarna Earth Commodities. All rights reserved.</div>
+                <div>Direct Indonesian Origin • Robusta • Cassia Vera • Cloves</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Specification Modal -->
+    <div id="spec-modal"
+        class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal/60 backdrop-blur-sm">
+        <div
+            class="bg-cream rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-forest/15">
+            <div class="p-6 sm:p-8">
+                <div class="flex justify-between items-start gap-4 mb-6">
+                    <div>
+                        <span id="modal-origin" class="text-xs font-bold uppercase tracking-wider text-brass">West
+                            Lampung, Indonesia</span>
+                        <h3 id="modal-title" class="font-serif text-2xl sm:text-3xl font-semibold text-forest mt-1">
+                            Product Title</h3>
+                        <p id="modal-subtitle" class="text-sm text-coffee font-medium mt-1">Subtitle</p>
+                    </div>
+                    <button onclick="closeModal()" aria-label="Close modal"
+                        class="p-2 rounded-xl text-charcoal/60 hover:bg-forest/10 hover:text-forest transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="rounded-2xl overflow-hidden aspect-[16/9] mb-6 border border-forest/10">
+                    <img id="modal-img" src="" alt="" class="w-full h-full object-cover">
+                </div>
+
+                <p id="modal-desc" class="text-sm text-charcoal/80 leading-relaxed mb-6"></p>
+
+                <!-- Specifications Table -->
+                <div class="bg-white rounded-2xl border border-forest/10 overflow-hidden mb-6">
+                    <div
+                        class="px-5 py-3 bg-forest/5 border-b border-forest/10 text-xs font-bold uppercase tracking-wider text-forest">
+                        Export Specifications
+                    </div>
+                    <div id="modal-specs" class="divide-y divide-forest/10 text-sm">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <button id="modal-inquire-btn"
+                        class="flex-1 py-3.5 px-6 rounded-xl bg-forest text-cream font-semibold text-sm hover:bg-forest-dark transition-all">
+                        Request Sample / Quote
+                    </button>
+                    <button onclick="closeModal()"
+                        class="py-3.5 px-6 rounded-xl border border-forest/20 text-forest font-medium text-sm hover:bg-forest/5 transition-all">
+                        Close
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>

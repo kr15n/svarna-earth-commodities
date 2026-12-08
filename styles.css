@@ -1,0 +1,10 @@
+/* Custom CSS for Svarna Earth Commodities */
+
+body {
+    background-color: #F9F7F2;
+    color: #1F2421;
+}
+
+#spec-modal {
+    backdrop-filter: blur(4px);
+}
